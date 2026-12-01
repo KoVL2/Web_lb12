@@ -3,7 +3,138 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Команди Git — Мій особистий блог</title>
-    
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            color: #222;
+        }
+
+        header {
+            background-color: rgb(8, 86, 8);
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid blue;
+        }
+
+        .header-title h1 {
+            font-size: 20px;
+        }
+
+        .header-title p {
+            font-size: 14px;
+        }
+
+        .header-nav a {
+            color: white;
+            margin-left: 15px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .header-nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            flex: 1;
+            max-width: 1200px;
+            width: 100%;
+            margin: 24px auto;
+            padding: 0 20px;
+        }
+
+        .page-heading {
+            margin-bottom: 20px;
+            font-size: 24px;
+            color: rgb(8, 86, 8);
+        }
+
+        .commands-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
+            align-items: start;
+        }
+
+        .cmd-group {
+            background-color: #fff;
+            border: 1px solid #d5d5d5;
+            border-radius: 4px;
+            padding: 16px;
+        }
+
+        .cmd-group h2 {
+            font-size: 18px;
+            margin-bottom: 14px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #e5e5e5;
+        }
+
+        .grp-repo h2 { color: #2e86de; }
+        .grp-observe h2 { color: #16a085; }
+        .grp-branches h2 { color: #27ae60; }
+        .grp-change h2 { color: #e67e22; }
+        .grp-sync h2 { color: #d35400; }
+        .grp-finally h2 { color: #c0392b; }
+
+        .cmd-item {
+            margin-bottom: 12px;
+        }
+
+        .cmd-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .cmd-desc {
+            font-size: 13px;
+            color: #444;
+            margin-bottom: 4px;
+            line-height: 1.4;
+        }
+
+        .cmd-code {
+            display: block;
+            background-color: #f6f8fa;
+            border: 1px solid #e1e4e8;
+            border-radius: 3px;
+            padding: 5px 8px;
+            font-family: Consolas, "Courier New", monospace;
+            font-size: 13px;
+            color: #111;
+            overflow-x: auto;
+        }
+
+        .cmd-group a {
+            color: #1b6b3a;
+            text-decoration: none;
+        }
+
+        .cmd-group a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: rgb(73, 41, 3);
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 12px;
+            line-height: 1.5;
+        }
+    </style>
 </head>
 <body>
 
