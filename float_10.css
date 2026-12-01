@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.wrapper {
+  width: 100%;
+  min-height: 100vh;
+  padding: 3px;
+  background-color: #ffffff;
+}
+
+.wrapper::after,
+.left-col::after,
+.mid-row::after,
+.mid-left::after,
+.pair-row::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.clear {
+  clear: both;
+}
+
+.left-col,
+.mid-left,
+.pair-row {
+  width: 100%;
+}
+
+.box {
+  float: left;
+  width: calc(100% - 6px);
+  margin: 3px;
+  border: 1px solid white;
+}
+
+.blue {
+  background-color: blue;
+  height: 120px;
+}
+
+.cyan {
+  background-color: #67c7f0;
+  height: 80px;
+}
+
+.coral {
+  background-color: red;
+  height: 80px;
+}
+
+.green {
+  background-color: green;
+  height: 110px;
+}
+
+.yellow {
+  background-color: yellow;
+  height: 130px;
+}
+
+.grey {
+  background-color: grey;
+  height: 150px;
+}
+
+.brown {
+  background-color: brown;
+  height: 90px;
+}
+
+@media (min-width: 500px) {
+  .pair-row .cyan,
+  .pair-row .coral {
+    width: calc(50% - 6px);
+    height: 95px;
+  }
+}
+
+@media (min-width: 750px) {
+  .wrapper {
+    height: 100vh;
+  }
+
+  .left-col {
+    float: left;
+    width: 75%;
+    height: calc(100vh - 96px);
+  }
+
+  .blue {
+    width: calc(100% - 6px);
+    height: 30%;
+  }
+
+  .mid-row {
+    height: calc(70% - 6px);
+  }
+
+  .mid-left {
+    float: left;
+    width: 66.6666%;
+    height: 100%;
+  }
+
+  .pair-row {
+    height: 42%;
+  }
+
+  .pair-row .cyan,
+  .pair-row .coral {
+    width: calc(50% - 6px);
+    height: calc(100% - 6px);
+  }
+
+  .mid-left .green {
+    width: calc(100% - 6px);
+    height: calc(58% - 6px);
+  }
+
+  .mid-row > .yellow {
+    float: left;
+    width: calc(33.3334% - 6px);
+    height: calc(100% - 6px);
+  }
+
+  .wrapper > .grey {
+    float: left;
+    width: calc(25% - 6px);
+    height: calc(100vh - 102px);
+  }
+
+  .wrapper > .brown {
+    width: calc(100% - 6px);
+    height: 84px;
+  }
+}
+
+@media (min-width: 950px) {
+  .left-col {
+    height: calc(100vh - 106px);
+  }
+
+  .wrapper > .grey {
+    height: calc(100vh - 112px);
+  }
+
+  .wrapper > .brown {
+    height: 94px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .left-col {
+    height: calc(100vh - 116px);
+  }
+
+  .wrapper > .grey {
+    height: calc(100vh - 122px);
+  }
+
+  .wrapper > .brown {
+    height: 104px;
+  }
+}

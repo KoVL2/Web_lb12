@@ -1,0 +1,111 @@
+:root {
+  --blue: blue;
+  --cyan: #67c7f0;
+  --coral: red;
+  --green: green;
+  --yellow: yellow;
+  --grey: grey;
+  --brown: brown;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.wrapper {
+  display: grid;
+  width: 100%;
+  min-height: 100vh;
+  gap: 3px;
+  padding: 3px;
+  grid-template-columns: 1fr;
+  grid-template-rows: 150px 110px 110px 160px 180px 200px 130px;
+  grid-template-areas:
+    "blue"
+    "cyan"
+    "coral"
+    "green"
+    "yellow"
+    "grey"
+    "brown";
+}
+
+.box {
+  border: 1px solid white;
+}
+
+.blue {
+  grid-area: blue;
+  background-color: var(--blue);
+}
+
+.cyan {
+  grid-area: cyan;
+  background-color: var(--cyan);
+}
+
+.coral {
+  grid-area: coral;
+  background-color: var(--coral);
+}
+
+.green {
+  grid-area: green;
+  background-color: var(--green);
+}
+
+.yellow {
+  grid-area: yellow;
+  background-color: var(--yellow);
+}
+
+.grey {
+  grid-area: grey;
+  background-color: var(--grey);
+}
+
+.brown {
+  grid-area: brown;
+  background-color: var(--brown);
+}
+
+@media (min-width: 500px) {
+  .wrapper {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 160px 130px 170px 190px 140px;
+    grid-template-areas:
+      "blue blue"
+      "cyan coral"
+      "green green"
+      "yellow grey"
+      "brown brown";
+  }
+}
+
+@media (min-width: 750px) {
+  .wrapper {
+    grid-template-columns: 1fr 1fr 1.5fr 1.5fr;
+    grid-template-rows: 1.3fr 1fr 1.3fr 1fr;
+    grid-template-areas:
+      "blue blue blue grey"
+      "cyan coral yellow grey"
+      "green green yellow grey"
+      "brown brown brown brown";
+  }
+}
+
+@media (min-width: 950px) {
+  .wrapper {
+    grid-template-columns: 1fr 1fr 1.6fr 1.4fr;
+    grid-template-rows: 1.35fr 1fr 1.35fr 1.05fr;
+  }
+}
+
+@media (min-width: 1200px) {
+  .wrapper {
+    grid-template-columns: 1fr 1fr 1.6fr 1.4fr;
+    grid-template-rows: 1.4fr 1fr 1.4fr 1.1fr;
+  }
+}

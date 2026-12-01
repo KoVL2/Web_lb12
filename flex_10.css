@@ -1,0 +1,173 @@
+:root {
+  --blue: blue;
+  --cyan: #67c7f0;
+  --coral: red;
+  --green: green;
+  --yellow: yellow;
+  --grey: grey;
+  --brown: brown;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100vh;
+  padding: 3px;
+}
+
+.left-col,
+.mid-left,
+.flex-red,
+.flex-yellow,
+.flex-grey {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.box {
+  margin: 3px;
+  border: 1px solid white;
+  min-width: 0;
+}
+
+.blue {
+  background-color: var(--blue);
+  min-height: 120px;
+}
+
+.cyan {
+  background-color: var(--cyan);
+  min-height: 100px;
+}
+
+.coral {
+  background-color: var(--coral);
+  min-height: 100px;
+}
+
+.green {
+  background-color: var(--green);
+  min-height: 130px;
+}
+
+.yellow {
+  background-color: var(--yellow);
+  min-height: 150px;
+}
+
+.grey {
+  background-color: var(--grey);
+  min-height: 160px;
+}
+
+.brown {
+  background-color: var(--brown);
+  min-height: 90px;
+}
+
+@media (min-width: 500px) {
+  .flex-red {
+    flex-direction: row;
+  }
+
+  .cyan,
+  .coral {
+    flex: 1 1 0;
+  }
+}
+
+@media (min-width: 750px) {
+  .wrapper {
+    height: 100vh;
+  }
+
+  .flex-grey {
+    flex: 1 1 auto;
+  }
+
+  .left-col {
+    flex: 1 1 auto;
+  }
+
+  .blue {
+    flex: 1.2 1 0;
+    min-height: 0;
+  }
+
+  .flex-yellow {
+    flex-direction: row;
+    flex: 2.3 1 0;
+    min-height: 0;
+  }
+
+  .mid-left {
+    flex: 7 1 0;
+  }
+
+  .flex-red {
+    flex: 1 1 0;
+    min-height: 0;
+  }
+
+  .cyan,
+  .coral,
+  .green {
+    min-height: 0;
+  }
+
+  .green {
+    flex: 1.3 1 0;
+  }
+
+  .yellow {
+    flex: 3 1 0;
+    min-height: 0;
+  }
+
+  .grey {
+    min-height: 0;
+  }
+
+  .brown {
+    flex: 0 0 80px;
+    min-height: 0;
+  }
+}
+
+@media (min-width: 950px) {
+  .flex-grey {
+    flex-direction: row;
+  }
+
+  .left-col {
+    flex: 8 1 0;
+  }
+
+  .grey {
+    flex: 2 1 0;
+  }
+}
+
+@media (min-width: 1200px) {
+  .blue {
+    flex: 1.35 1 0;
+  }
+
+  .brown {
+    flex: 0 0 95px;
+  }
+}
