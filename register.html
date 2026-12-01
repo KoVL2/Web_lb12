@@ -1,11 +1,10 @@
-<!DOCTYPE html>
-<html lang="uk">
+<html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Реєстрація користувача</title>
     <style>
-        * {
+    * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
@@ -145,17 +144,44 @@
                 Реєстрація користувача
             </div>
             <form class="form-body">
-            </form>
-            <div class="form-group">
+                <div class="form-group">
                     <label for="surname">Прізвище</label>
                     <input type="text" id="surname" name="surname">
                 </div>
+
                 <div class="form-group">
                     <label for="name">Ім'я</label>
                     <input type="text" id="name" name="name">
                 </div>
+
+                <div class="form-group">
+                    <label for="login">Логін</label>
+                    <input type="text" id="login" name="login">
+                </div>
+
+                <div class="form-group">
+                    <label for="group">Навчальна група</label>
+                    <select id="group" name="group">
+                        <option value="303-ТН">303-ТН</option>
+                        <option value="201-КБ">201-КБ</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" name="password">
+                </div>
+
+                <div class="form-group">
+                    <label for="confirm_password">Підтвердження паролю</label>
+                    <input type="password" id="confirm_password" name="password_confirm">
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-submit">Зареєструватись</button>
+                </div>
+            </form>
         </div>
-        
     </main>
 
     <footer>
