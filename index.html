@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Головна — Мій особистий блог</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            color: #222;
+        }
+
+        header {
+            background-color: rgb(8, 86, 8);
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid blue;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .header-title h1 {
+            font-size: 20px;
+        }
+
+        .header-title p {
+            font-size: 14px;
+        }
+
+        .header-nav a {
+            color: white;
+            margin-left: 15px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .header-nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            flex: 1;
+            max-width: 960px;
+            width: 100%;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .hero {
+            background-color: #fff;
+            border: 1px solid #d5d5d5;
+            border-radius: 4px;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+
+        .hero h2 {
+            color: rgb(8, 86, 8);
+            margin-bottom: 10px;
+            font-size: 22px;
+        }
+
+        .hero p {
+            color: #444;
+            line-height: 1.5;
+            font-size: 15px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #fff;
+            border: 1px solid #d5d5d5;
+            border-radius: 4px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+            color: #111;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: #555;
+            line-height: 1.45;
+            margin-bottom: 16px;
+        }
+
+        .card a {
+            display: inline-block;
+            text-align: center;
+            background-color: rgb(8, 86, 8);
+            color: #fff;
+            text-decoration: none;
+            padding: 9px 14px;
+            border-radius: 3px;
+            font-size: 14px;
+        }
+
+        .card a:hover {
+            opacity: 0.9;
+        }
+
+        footer {
+            background-color: rgb(73, 41, 3);
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 12px;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-title">
+            <h1>Мій особистий блог</h1>
+            <p>Владислав Косік</p>
+        </div>
+        <nav class="header-nav">
+            <a href="index.html">Головна</a>
+            <a href="register.html">Реєстрація</a>
+            <a href="git_commands.html">Команди Git</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Лабораторна робота №12 — Git та публікація проєкту</h2>
+            <p>
+                Головна сторінка репозиторію <strong>Web_lb12</strong>. Оберіть потрібний розділ нижче,
+                щоб переглянути форму реєстрації, довідник команд Git або сторінки попередньої роботи.
+            </p>
+        </section>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Форма реєстрації</h3>
+                <p>Сторінка реєстрації користувача (<code>register.html</code>), розроблена у гілці <code>task_1.12</code>.</p>
+                <a href="register.html">Відкрити register.html</a>
+            </div>
+
+            <div class="card">
+                <h3>Команди Git</h3>
+                <p>Довідник команд Git згрупований за категоріями (<code>git_commands.html</code>) у гілці <code>git_commands</code>.</p>
+                <a href="git_commands.html">Відкрити git_commands.html</a>
+            </div>
+
+            <div class="card">
+                <h3>Адаптивна верстка (ЛЗ 1.10)</h3>
+                <p>Перехід до макетів адаптивної верстки з попередньої роботи.</p>
+                <a href="KosikLab10_grid.html">Перейти до верстки</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; Всі права захищені.</p>
+        <p>Розробник: студент Косік В.В. група 303-ТН</p>
+    </footer>
+
+</body>
+</html>
